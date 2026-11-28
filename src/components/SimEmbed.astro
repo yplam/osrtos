@@ -98,38 +98,100 @@ const svg = lesson ? `lesson/${lesson}.${first}.svg` : `scenario/${scenario}.${f
     height: auto;
     margin: 0 auto;
   }
+
+  /* Added by the loader below when the bundle could not be loaded. */
+  .sim-embed :global(.sim-embed-failed) {
+    margin: 1rem 0 0;
+    font-size: 0.875rem;
+    text-align: center;
+  }
+
+  .sim-embed :global(.sim-embed-failed button) {
+    padding: 0.125rem 0.625rem;
+    border: 1px solid currentColor;
+    border-radius: 0.25rem;
+    font: inherit;
+    cursor: pointer;
+  }
 </style>
 
 <script>
   const elements = document.querySelectorAll<HTMLElement>('rtos-sim[data-js]');
 
   // One simulator per page, so one load: a second call (a step link clicked
-  // while the stylesheet is still loading) must not start the bundle early.
+  // while the bundle is still loading) must not start it again.
   let loading = false;
+  let styled = false;
+  // Counts the attempts. A retry asks for `<file>?retry=<n>`: a browser may
+  // remember that a module failed to load and not fetch the same address again.
+  let attempts = 0;
+  // A load that failed is tried again after these waits. After the last one
+  // the reader is told, with a button to try once more.
+  const RETRY_AFTER_MS = [1000, 4000];
 
   function load(el: HTMLElement) {
-    const {js, css} = el.dataset;
-    if (!js || loading) return;
+    if (loading || customElements.get('rtos-sim')) return;
     loading = true;
-    // The bundle defines the <rtos-sim> custom element. If it fails to load,
-    // the static SVG simply stays. It is added as a script tag, not with
-    // import(): the Vite dev server rewrites a dynamic import to `<url>?import`
-    // and then refuses to serve it, because files in public/ cannot be imported.
+    attempt(el, 0);
+  }
+
+  function attempt(el: HTMLElement, retry: number) {
+    const {js, css} = el.dataset;
+    if (!js) return;
+    const again = attempts++ === 0 ? '' : `?retry=${attempts - 1}`;
+    const failed = (node: Element) => {
+      node.remove();
+      const wait = RETRY_AFTER_MS[retry];
+      if (wait === undefined) giveUp(el);
+      else setTimeout(() => attempt(el, retry + 1), wait);
+    };
+    // The bundle defines the <rtos-sim> custom element. Until it has loaded,
+    // the static SVG stays. It is added as a script tag, not with import(): the
+    // Vite dev server rewrites a dynamic import to `<url>?import` and then
+    // refuses to serve it, because files in public/ cannot be imported.
     const run = () => {
-      if (document.querySelector(`script[src="${js}"]`)) return;
       const script = document.createElement('script');
       script.type = 'module';
-      script.src = js;
+      script.src = js + again;
+      script.onerror = () => failed(script);
       document.head.append(script);
     };
-    if (!css || document.querySelector(`link[href="${css}"]`)) return run();
-    // The stylesheet first, so the simulator never shows unstyled.
+    if (!css || styled || document.querySelector(`link[rel="stylesheet"][href="${css}"]`)) {
+      return run();
+    }
+    // The bundle is fetched while the stylesheet loads, but runs after it, so
+    // the simulator never shows unstyled.
+    const preload = document.createElement('link');
+    preload.rel = 'modulepreload';
+    preload.href = js + again;
+    preload.onload = preload.onerror = () => preload.remove();
     const link = document.createElement('link');
     link.rel = 'stylesheet';
-    link.href = css;
-    link.onload = run;
-    link.onerror = run;
-    document.head.append(link);
+    link.href = css + again;
+    link.onload = () => {
+      styled = true;
+      run();
+    };
+    link.onerror = () => failed(link);
+    document.head.append(preload, link);
+  }
+
+  // The static SVG stays; below it the reader is told, and can try again.
+  function giveUp(el: HTMLElement) {
+    loading = false;
+    const note = document.createElement('p');
+    note.className = 'sim-embed-failed';
+    note.setAttribute('role', 'status');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Try again';
+    button.onclick = () => {
+      note.remove();
+      load(el);
+    };
+    note.append('The interactive simulator could not be loaded. ', button);
+    // Inside the element: the bundle hides what it finds there once it has rendered.
+    el.append(note);
   }
 
   // Moves the page's simulator to a step link (`#sim:…`), scrolling it into view.

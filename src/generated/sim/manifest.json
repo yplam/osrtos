@@ -1,7 +1,7 @@
 {
   "simulator": {
     "version": "0.0.0",
-    "commit": "f4605208417d253004acb651b56e43f51ac5b87b",
+    "commit": "39aa2b7a26803ffc002a264130f8b4efe416bbe0",
     "dirty": false
   },
   "kernels": {
@@ -23,7 +23,7 @@
     }
   },
   "bundle": {
-    "js": "rtos-sim.b45fa1fa83.js",
+    "js": "rtos-sim.5b845247ad.js",
     "css": "rtos-sim.1d9f6d2ea1.css",
     "code": {
       "freertos": "code.freertos.3580e5ad0a.json",
