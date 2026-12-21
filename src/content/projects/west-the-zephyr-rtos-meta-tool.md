@@ -6,7 +6,7 @@ summary: West is the official command-line meta-tool for the Zephyr RTOS project
   is highly extensible through custom sub-commands.
 slug: west-the-zephyr-rtos-meta-tool
 codeUrl: https://github.com/zephyrproject-rtos/west
-siteUrl: https://docs.zephyrproject.org/latest/guides/west/index.html
+siteUrl: https://docs.zephyrproject.org/latest/develop/west/index.html
 star: 303
 version: v1.5.0
 lastUpdated: '2025-12-01'
