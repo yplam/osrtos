@@ -8,14 +8,14 @@ summary: PlatformIO Core is a cross-platform, multi-architecture build system an
 slug: platformio-platformio-core
 codeUrl: https://github.com/platformio/platformio-core
 siteUrl: https://platformio.org
-star: 9627
+star: 9748
 version: v6.2.0
-lastUpdated: '2026-10-16'
+lastUpdated: '2026-12-29'
 licenses:
 - Apache-2.0
 libraryType: Middleware
 createdAt: '2026-01-04'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

@@ -7,9 +7,9 @@ summary: HeliOS is a lightweight, multitasking kernel designed for low-power emb
   for Arduino and ARM Cortex-M platforms.
 slug: heliosproj-helios
 codeUrl: https://github.com/heliosproj/HeliOS
-star: 412
-version: 0.4.1
-lastUpdated: '2023-03-28'
+star: 411
+version: 0.5.0
+lastUpdated: '2026-12-20'
 components:
 - Scheduler
 - Memory Management
@@ -25,7 +25,7 @@ licenses:
 libraries:
 - CMSIS
 createdAt: '2025-12-29'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

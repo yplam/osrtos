@@ -7,9 +7,9 @@ summary: Neptune OS is a microkernel-based operating system that implements a Wi
   via seL4 IPC.
 slug: cl91-neptuneos
 codeUrl: https://github.com/cl91/NeptuneOS
-star: 487
+star: 500
 version: v0.4.0004
-lastUpdated: '2026-10-29'
+lastUpdated: '2026-12-14'
 components:
 - Scheduler
 - Memory Management
@@ -44,7 +44,7 @@ libraries:
 - Open Fabrics Alliance NVMe
 - LKL
 createdAt: '2025-12-31'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

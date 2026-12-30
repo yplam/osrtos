@@ -7,14 +7,14 @@ summary: LevelX is a specialized flash wear leveling library for embedded system
   interruptions.
 slug: eclipse-threadx-levelx
 codeUrl: https://github.com/eclipse-threadx/levelx
-star: 155
+star: 156
 version: v6.5.2.202603_rel
 lastUpdated: '2026-10-02'
 licenses:
 - MIT
 libraryType: FileSystem
 createdAt: '2025-12-29'
-updatedAt: '2026-10-27'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

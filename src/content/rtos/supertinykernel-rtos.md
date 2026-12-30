@@ -10,7 +10,7 @@ codeUrl: https://github.com/SuperTinyKernel-RTOS/stk
 siteUrl: https://supertinykernel.org
 star: 38
 version: 1.08.0
-lastUpdated: '2026-11-22'
+lastUpdated: '2026-12-29'
 components:
 - Scheduler
 - Synchronization
@@ -33,7 +33,7 @@ licenses:
 libraries:
 - SEGGER SystemView
 createdAt: '2026-04-29'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

@@ -6,7 +6,7 @@ codeUrl: https://github.com/DISTORTEC/distortos
 siteUrl: http://distortos.org/
 date: '2016-11-29'
 lastUpdated: '2026-07-16'
-star: 470
+star: 471
 components: []
 libraries: []
 licenses:
@@ -15,7 +15,7 @@ platforms:
 - ARM
 summary: distortos is an object-oriented C++ RTOS for microcontrollers.
 createdAt: '2024-11-27'
-updatedAt: '2026-10-27'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

@@ -7,14 +7,14 @@ summary: RTEdbg is a lightweight, minimally intrusive binary data logging and tr
   execution.
 slug: rtedbg-rtedbg
 codeUrl: https://github.com/RTEdbg/RTEdbg
-star: 232
+star: 234
 version: v1.02.00
 lastUpdated: '2026-11-05'
 licenses:
 - MIT
 libraryType: Tracing
 createdAt: '2026-01-05'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

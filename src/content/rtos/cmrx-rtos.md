@@ -8,9 +8,9 @@ summary: CMRX is security-oriented, high-performance microkernel targeted toward
 slug: cmrx
 codeUrl: https://github.com/ventZl/cmrx
 siteUrl: http://cmrxrtos.org/
-star: 144
+star: 171
 version: v0.2.2
-lastUpdated: '2026-11-17'
+lastUpdated: '2026-12-24'
 components:
 - Scheduler
 - IPC
@@ -23,7 +23,7 @@ platforms:
 licenses:
 - MIT
 createdAt: '2026-10-01'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

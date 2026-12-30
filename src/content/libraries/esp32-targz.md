@@ -9,8 +9,8 @@ summary: ESP32-targz is a comprehensive Arduino-compatible library for ESP32, ES
 codeUrl: https://github.com/tobozo/ESP32-targz
 siteUrl: https://github.com/tobozo/ESP32-targz
 star: 150
-version: v1.4.1
-lastUpdated: '2026-11-19'
+version: v1.4.3
+lastUpdated: '2026-12-07'
 components:
 - FileSystem
 - Storage
@@ -25,7 +25,7 @@ platforms:
 - ARM Cortex-M
 libraryType: Middleware
 createdAt: '2025-12-27'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

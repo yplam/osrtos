@@ -8,15 +8,15 @@ summary: Reliance Edge is a small, portable, and power-fail safe file system des
 slug: tuxera-reliance-edge
 codeUrl: https://github.com/tuxera/reliance-edge
 siteUrl: https://www.tuxera.com/products/tuxera-edge-fs/
-star: 123
+star: 126
 version: v3.0
-lastUpdated: '2026-05-26'
+lastUpdated: '2026-12-03'
 licenses:
 - GPL-2.0
 - Commercial
 libraryType: FileSystem
 createdAt: '2026-01-04'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

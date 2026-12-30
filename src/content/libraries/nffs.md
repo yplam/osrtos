@@ -7,7 +7,7 @@ summary: The Newtron Flash File System (NFFS) is a lightweight, reliable flash f
   native support for both the Apache Mynewt and Zephyr RTOS environments.
 codeUrl: https://github.com/apache/mynewt-nffs
 siteUrl: https://github.com/apache/mynewt-nffs
-star: 36
+star: 37
 lastUpdated: '2024-07-30'
 components:
 - FileSystem
@@ -22,7 +22,7 @@ licenses:
 - Apache-2.0
 libraryType: FileSystem
 createdAt: '2024-07-30'
-updatedAt: '2024-07-30'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

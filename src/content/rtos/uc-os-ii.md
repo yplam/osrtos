@@ -5,7 +5,7 @@ version: v2.93.01
 codeUrl: https://github.com/SiliconLabs/uC-OS2
 siteUrl: https://doc.micrium.com/display/ucos/
 date: '2020-05-04'
-lastUpdated: '2023-01-05'
+lastUpdated: '2026-12-15'
 star: 746
 components:
 - FileSystem
@@ -32,7 +32,7 @@ platforms:
 summary: μC/OS-II is a portable, ROMable, scalable, preemptive, real-time deterministic
   multitasking kernel for microprocessors, microcontrollers and DSPs.
 createdAt: '2023-01-05'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features

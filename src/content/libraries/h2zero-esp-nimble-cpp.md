@@ -8,14 +8,14 @@ summary: esp-nimble-cpp is a high-performance, thread-safe C++ wrapper for the A
 slug: h2zero-esp-nimble-cpp
 codeUrl: https://github.com/h2zero/esp-nimble-cpp
 siteUrl: https://h2zero.github.io/esp-nimble-cpp/
-star: 297
-version: 2.6.0
-lastUpdated: '2026-11-05'
+star: 298
+version: 2.6.1
+lastUpdated: '2026-12-10'
 licenses:
 - Apache-2.0
 libraryType: Wireless
 createdAt: '2025-12-29'
-updatedAt: '2026-11-24'
+updatedAt: '2026-12-30'
 ---
 
 ### Features
